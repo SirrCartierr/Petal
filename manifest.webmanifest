@@ -1,0 +1,14 @@
+{
+  "name": "Petal · Period tracker",
+  "short_name": "Petal",
+  "description": "A free, personal cycle calendar and daily journal.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff4f7",
+  "theme_color": "#fff4f7",
+  "icons": [
+    {"src":"./assets/petal-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"./assets/petal-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}
